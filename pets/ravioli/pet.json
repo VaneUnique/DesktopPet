@@ -1,0 +1,149 @@
+{
+  "id": "ravioli",
+  "name": "Ravioli",
+  "version": 1,
+  "placeholder": false,
+  "frame": {
+    "width": 256,
+    "height": 256,
+    "anchorX": 128,
+    "anchorY": 224,
+    "defaultScale": 0.72,
+    "minScale": 0.5,
+    "maxScale": 1.6
+  },
+  "bodyBounds": {
+    "x": 50,
+    "y": 31,
+    "w": 155,
+    "h": 197
+  },
+  "hitAreas": {
+    "head": {
+      "x": 93,
+      "y": 40,
+      "w": 68,
+      "h": 59
+    },
+    "body": {
+      "x": 85,
+      "y": 99,
+      "w": 84,
+      "h": 125
+    }
+  },
+  "animations": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "move_side": {
+      "file": "sprites/move_side.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "move_front": {
+      "file": "sprites/move_front.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "move_back": {
+      "file": "sprites/move_back.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "dance_1": {
+      "file": "sprites/dance_1.png",
+      "frames": 16,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "wave": {
+      "file": "sprites/wave.png",
+      "frames": 10,
+      "columns": 4,
+      "fps": 10,
+      "loop": false
+    },
+    "drag": {
+      "file": "sprites/drag.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "snack_eat": {
+      "file": "sprites/snack_eat.png",
+      "frames": 10,
+      "columns": 4,
+      "fps": 10,
+      "loop": false
+    },
+    "sleep": {
+      "file": "sprites/sleep.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "spawn": {
+      "file": "sprites/spawn.png",
+      "frames": 10,
+      "columns": 4,
+      "fps": 12,
+      "loop": false
+    },
+    "land": {
+      "file": "sprites/land.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 12,
+      "loop": false
+    },
+    "fall": {
+      "file": "sprites/fall.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "pat": {
+      "file": "sprites/pat.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 10,
+      "loop": false
+    },
+    "poke": {
+      "file": "sprites/poke.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 10,
+      "loop": false
+    },
+    "dance_2": {
+      "file": "sprites/dance_2.png",
+      "frames": 16,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "cheer": {
+      "file": "sprites/cheer.png",
+      "frames": 10,
+      "columns": 4,
+      "fps": 10,
+      "loop": false
+    }
+  }
+}

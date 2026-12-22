@@ -1,0 +1,71 @@
+{
+  "name": "grib-desktop-pet",
+  "version": "0.1.0",
+  "description": "Grib — a small, chaotic desktop gremlin that lives on your screen.",
+  "main": "./out/main/index.js",
+  "author": "Grib",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "assets": "node scripts/generate-placeholder.mjs",
+    "assets:ravi": "node scripts/generate-ravi.mjs",
+    "assets:ravioli": "node scripts/generate-ravioli.mjs",
+    "import:ravioli": "node scripts/import-ravioli-photo.mjs",
+    "validate:pet": "node scripts/validate-pet.mjs pets/grib",
+    "validate:ravi": "node scripts/validate-pet.mjs pets/ravi",
+    "validate:ravioli": "node scripts/validate-pet.mjs pets/ravioli",
+    "validate:pets": "node scripts/validate-pet.mjs pets/grib && node scripts/validate-pet.mjs pets/ravi && node scripts/validate-pet.mjs pets/ravioli",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "dist": "electron-vite build && electron-builder --win"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6",
+    "tsx": "^4.20.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3"
+  },
+  "build": {
+    "appId": "dev.grib.desktoppet",
+    "productName": "Grib",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "pets",
+        "to": "pets"
+      },
+      {
+        "from": "resources",
+        "to": "resources"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Grib"
+    }
+  }
+}

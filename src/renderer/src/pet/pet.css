@@ -1,0 +1,27 @@
+/* The pet window is a transparent, click-through canvas that only captures the mouse over opaque pixels. */
+body.pet-view {
+  background: transparent;
+  overflow: hidden;
+}
+
+body.pet-view #app {
+  width: 100%;
+  height: 100%;
+}
+
+#pet-canvas {
+  position: fixed;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+body.pet-view.pet-hover #pet-canvas {
+  cursor: grab;
+}
+
+body.pet-view.pet-grabbing #pet-canvas {
+  cursor: grabbing;
+}

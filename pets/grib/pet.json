@@ -1,0 +1,161 @@
+{
+  "id": "grib",
+  "name": "Grib",
+  "version": 1,
+  "placeholder": false,
+  "frame": {
+    "width": 256,
+    "height": 256,
+    "anchorX": 128,
+    "anchorY": 224,
+    "defaultScale": 0.72,
+    "minScale": 0.5,
+    "maxScale": 1.6
+  },
+  "bodyBounds": {
+    "x": 40,
+    "y": 20,
+    "w": 176,
+    "h": 204
+  },
+  "hitAreas": {
+    "head": {
+      "x": 88,
+      "y": 49,
+      "w": 80,
+      "h": 84
+    },
+    "cheek_left": {
+      "x": 82,
+      "y": 133,
+      "w": 35,
+      "h": 42
+    },
+    "cheek_right": {
+      "x": 139,
+      "y": 133,
+      "w": 35,
+      "h": 42
+    },
+    "body": {
+      "x": 66,
+      "y": 118,
+      "w": 123,
+      "h": 106
+    }
+  },
+  "animations": {
+    "idle": {
+      "file": "sprites/idle.png",
+      "frames": 8,
+      "columns": 4,
+      "fps": 8,
+      "loop": true
+    },
+    "move_front": {
+      "file": "sprites/move_front.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 12,
+      "loop": true
+    },
+    "move_back": {
+      "file": "sprites/move_back.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 12,
+      "loop": true
+    },
+    "move_side": {
+      "file": "sprites/move_side.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 12,
+      "loop": true
+    },
+    "dance_1": {
+      "file": "sprites/dance_1.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "dance_2": {
+      "file": "sprites/dance_2.png",
+      "frames": 12,
+      "columns": 4,
+      "fps": 12,
+      "loop": true
+    },
+    "wave": {
+      "file": "sprites/wave.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 10,
+      "loop": false
+    },
+    "drag": {
+      "file": "sprites/drag.png",
+      "frames": 3,
+      "columns": 3,
+      "fps": 6,
+      "loop": true
+    },
+    "snack_eat": {
+      "file": "sprites/snack_eat.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 10,
+      "loop": false
+    },
+    "pat": {
+      "file": "sprites/pat.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 10,
+      "loop": false
+    },
+    "poke": {
+      "file": "sprites/poke.png",
+      "frames": 4,
+      "columns": 2,
+      "fps": 10,
+      "loop": false
+    },
+    "land": {
+      "file": "sprites/land.png",
+      "frames": 4,
+      "columns": 2,
+      "fps": 12,
+      "loop": false
+    },
+    "fall": {
+      "file": "sprites/fall.png",
+      "frames": 3,
+      "columns": 3,
+      "fps": 8,
+      "loop": true
+    },
+    "spawn": {
+      "file": "sprites/spawn.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 12,
+      "loop": false
+    },
+    "sleep": {
+      "file": "sprites/sleep.png",
+      "frames": 4,
+      "columns": 2,
+      "fps": 6,
+      "loop": true
+    },
+    "cheer": {
+      "file": "sprites/cheer.png",
+      "frames": 6,
+      "columns": 3,
+      "fps": 10,
+      "loop": false
+    }
+  }
+}
